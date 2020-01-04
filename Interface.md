@@ -1,4 +1,4 @@
-此頁面將對各頁面控制項進行解說
+此頁面將對程式內各頁面控制項進行解說
 
 \
 [搜尋頁面](https://xd.adobe.com/view/fd17e70c-f74d-42f1-528a-f2444545fc78-8b26/?fbclid=IwAR3OVLSwhtUcMKDKYJuUw6MswEDKQaqDPejpGg_yggMXMHlz-1VGmYkD8Fg)
