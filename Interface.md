@@ -34,3 +34,20 @@ Result 1~4為搜尋結果
 \
 [詳細資料](https://xd.adobe.com/view/fd17e70c-f74d-42f1-528a-f2444545fc78-8b26/screen/d762b112-d363-4c7f-8775-9be7602fa247/iPhone-X-XS-5?fbclid=IwAR3OVLSwhtUcMKDKYJuUw6MswEDKQaqDPejpGg_yggMXMHlz-1VGmYkD8Fg)
 ---
+使用者點選 搜尋結果 頁面的任一 result 時，將會跳至此頁面。
+
+此頁面顯示該藥品的詳細資料
+
+預計以XML/HTML製作
+
+\
+使用者可點選右上角灰框，回至上一頁(搜尋結果)。
+
+\
+[功能列表](https://xd.adobe.com/view/fd17e70c-f74d-42f1-528a-f2444545fc78-8b26/screen/897c4134-9270-4de1-939b-caead44dd330/iPhone-X-XS-2?fbclid=IwAR3OVLSwhtUcMKDKYJuUw6MswEDKQaqDPejpGg_yggMXMHlz-1VGmYkD8Fg)
+---
+使用者點選左上角灰框時將進入此頁面
+
+此頁面目前僅有「搜尋」選項
+
+將會視未來使用者需求，增加其他選項
